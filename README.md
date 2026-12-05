@@ -17,6 +17,6 @@
 <!-- daily-article:start -->
 ## 最新文章
 
-- [2026-12-05 · 短视频去水印 API 排错实录：用状态码和请求阶段定位 TikTok 解析问题](articles/2026-12-05.md)
+- [2026-12-06 · 抖音快手去水印 API 接入：分享文案带换行和反斜杠时，JSON 到底怎么构造](articles/2026-12-06.md)
 - [历史文章](articles/)
 <!-- daily-article:end -->
