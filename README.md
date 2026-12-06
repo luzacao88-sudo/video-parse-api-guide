@@ -17,6 +17,6 @@
 <!-- daily-article:start -->
 ## 最新文章
 
-- [2026-12-06 · 抖音快手去水印 API 接入：分享文案带换行和反斜杠时，JSON 到底怎么构造](articles/2026-12-06.md)
+- [2026-12-07 · 抖音快手去水印 API 怎么排查报错？用豆包链接走一遍 HTTP 错误、网络错误和解析失败](articles/2026-12-07.md)
 - [历史文章](articles/)
 <!-- daily-article:end -->
