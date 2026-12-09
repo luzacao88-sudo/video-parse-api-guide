@@ -17,6 +17,6 @@
 <!-- daily-article:start -->
 ## 最新文章
 
-- [2026-12-09 · 别再踩这些坑：快手去水印 API 接入排错清单](articles/2026-12-09.md)
+- [2026-12-10 · 抖音快手去水印 API 怎么选：自己下、群里工具、video.zacao.top 三列对比](articles/2026-12-10.md)
 - [历史文章](articles/)
 <!-- daily-article:end -->
