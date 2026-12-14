@@ -17,6 +17,6 @@
 <!-- daily-article:start -->
 ## 最新文章
 
-- [2026-12-14 · 短视频去水印 API 接入笔记：微博分享文案里的换行与反斜杠，JSON 到底怎么拼](articles/2026-12-14.md)
+- [2026-12-15 · 抖音去水印 API 报错了？用客服问答的方式，把 HTTP 错误、网络错误和解析失败分清楚](articles/2026-12-15.md)
 - [历史文章](articles/)
 <!-- daily-article:end -->
