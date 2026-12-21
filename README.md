@@ -17,6 +17,6 @@
 <!-- daily-article:start -->
 ## 最新文章
 
-- [2026-12-21 · 抖音 TikTok 去水印 API 排错：用状态码和请求阶段定位鉴权、限流与上游异常](articles/2026-12-21.md)
+- [2026-12-22 · 微博分享文案里的换行和反斜杠，JSON 怎么拼才不翻车：短视频去水印 API 接入手记](articles/2026-12-22.md)
 - [历史文章](articles/)
 <!-- daily-article:end -->
