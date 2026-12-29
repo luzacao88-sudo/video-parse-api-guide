@@ -17,6 +17,6 @@
 <!-- daily-article:start -->
 ## 最新文章
 
-- [2026-12-29 · 抖音去水印 API 排错：用状态码定位鉴权、限流与上游异常](articles/2026-12-29.md)
+- [2026-12-30 · 抖音快手去水印 API 接入笔记：微博分享文案带换行和反斜杠时，JSON 该怎么拼](articles/2026-12-30.md)
 - [历史文章](articles/)
 <!-- daily-article:end -->
